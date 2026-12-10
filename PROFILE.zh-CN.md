@@ -1,74 +1,50 @@
-# lawyer112 中文能力简介
+# lawyer112 中文简介
 
-## 一句话定位
+> **让 AI 停止空聊，开始闭环交付。**  
+> 专注本地优先（Local-First）AI 系统、可复核 Agent 任务协议、私有知识图谱与创作者自动化工程基础设施。
 
-我做的是让 AI 真正干活的那一层：把想法、资料、任务、证据和复核连成闭环。
+---
 
-## 我在解决什么问题
+## 核心理念
 
-很多 AI 产品停在“对话”和“总结”这一步。真正麻烦的是后面：
+市面上绝大多数 AI 工具只解决「生成更多内容」的问题，却把最耗人精力的后续环节留在了聊天框外面：
 
-- 这个想法下一步谁来做？
-- 项目证据放在哪里？
-- Agent 做完以后谁复核？
-- 下次继续时，系统怎么知道过去发生了什么？
-- 私有资料能不能不上传到外部平台？
+- 碎片笔记、收藏与思路，下一步谁来推进？
+- Agent 跑完一步，拿什么证据证明它真的做对了？
+- 多轮协作之后，系统如何把经验沉淀为可复用的长期记忆？
+- 私有数据和业务流程，如何在本地安全闭环而不强绑定外部云？
 
-我的方向是把这些问题做成一个本地优先、可部署、可审计的工作系统。
+```text
+碎片输入 ──▶ 本地 Markdown Wiki ──▶ 可执行任务
+                  ▲                      │
+                  │                      ▼
+            经验回写知识库 ◀── 人工/审核 ◀── Agent 认领与证据提交
+```
 
-## 主攻方向
+---
 
-- Personal OS：个人或团队的任务状态、项目推进、复核闭环
-- Personal Wiki：Markdown 知识库、长期项目记录、知识图谱和检索结构
-- Agent Workflow：任务认领、执行证据、Review、上下文回放
-- Local-first AI：本地部署、内网服务、私有数据、OpenAI-compatible 网关
-- Automation Workbench：内容生产、研究写作、运营流程、管理后台、数据工具
+## 代表开源项目
 
-## 代表项目
+| 项目 | 核心定位 | 技术栈 |
+| :--- | :--- | :--- |
+| [**personal-os-wiki**](https://github.com/lawyer112/personal-os-wiki) | 面向 AI Agent 的本地优先 Personal OS + Markdown 知识库，内置知识图谱、任务认领与证据复核闭环 | TypeScript · Next.js · Docker |
+| [**wechat-publisher-gateway-v2**](https://github.com/lawyer112/wechat-publisher-gateway-v2) | 基于微信云托管的微信公众号发布网关，免维护 AppSecret / access_token / IP 白名单，专为 AI Agent 自动化打造 | Python · Django · CloudRun |
+| [**mbti-ai-open-study**](https://github.com/lawyer112/mbti-ai-open-study) | 12 语言 MBTI × AI 协作习惯开放调研与交互站点（[在线访问](https://lawyer112.github.io/mbti-ai-open-study/)） | HTML · GitHub Pages |
 
-### Personal OS + Personal Wiki
+---
 
-仓库：[lawyer112/personal-os-wiki](https://github.com/lawyer112/personal-os-wiki)
+## 主攻工程方向
 
-这是一个面向 AI Agent 的本地优先 Personal OS + Markdown Wiki。它不是普通笔记
-软件，而是笔记之后的执行层：下一步是什么、谁认领、提交了什么证据、谁复核、
-哪些结果要写回长期知识库。
+- **Personal OS & LLM Wiki**：本地优先知识库、知识图谱、任务推进引擎与审核闭环
+- **Agent Workflows & MCP / Skills**：多 Agent 任务认领、证据提交、对抗评测与上下文回放
+- **内容与媒体自动化流水线**：词级对齐视觉播客引擎、公众号免白名单发布网关、代码级出版排版工具链
+- **独立研究与双语科普**：英文视觉播客 [Zero Entropy](https://www.youtube.com/@ZeroEntropyShow) / 中文频道 [零熵](https://www.youtube.com/@lingshang0)
 
-适合解决的问题：
+---
 
-- 笔记、收藏、语音转写很多，但很难变成下一步行动
-- 多个 Agent 或工具都在工作，但缺少统一的任务状态和复核机制
-- 项目材料分散，后续接手时不知道上下文、证据和决策依据
-- 想要本地优先、可审计、可打包的个人或团队知识系统
+## 交流与定制合作
 
-## 可定制方向
+欢迎在 [personal-os-wiki Discussions](https://github.com/lawyer112/personal-os-wiki/discussions) 发起技术讨论或提交 Issue。
 
-- 私有个人知识库 / 团队知识库
-- AI Agent 任务工作台
-- 本地 AI 网关和多模型调用层
-- 自媒体、研究、写作、剪辑、运营类自动化工作台
-- 企业或个人内部管理后台、数据看板、业务流程工具
-- GitHub 开源项目包装：README、Release、Demo、Issue 模板、首屏定位
-
-## 联系方式
-
-- QQ：1908734030
-
-## 合作边界
-
-更适合：
-
-- 需要私有数据、本地控制、长期上下文的 AI 系统
-- 需要把“想法和资料”变成“任务和结果”的工作流
-- 需要从原型走向可部署、可复核、可维护的项目
-
-不适合：
-
-- 只要一个一次性聊天提示词
-- 没有数据边界和执行流程的纯概念型项目
-- 只追求表面页面，不关心真实业务闭环的项目
-
-## 当前公开展示重点
-
-目前公开重点放在 Personal OS + Personal Wiki。其他方向可以作为能力描述保留，
-但不把私有项目的源码、客户数据、部署细节暴露到公开 GitHub。
+如需私有知识库、Agent 任务工作台、本地 AI 网关或自动化内容管线定制合作：
+- **QQ**：`1908734030`

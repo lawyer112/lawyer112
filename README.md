@@ -1,83 +1,63 @@
 <h1 align="center">lawyer112</h1>
 
 <p align="center">
-  <strong>I build the layer where AI stops chatting and starts closing loops.</strong>
-</p>
-
-<p align="center">
-  我做的是让 AI 真正干活的那一层：把想法、资料、任务、证据和复核连成闭环。
+  <strong>Building the execution layer where AI stops chatting and starts closing loops.</strong><br/>
+  <sub>构建本地优先的 AI 系统、可复核 Agent 工作台与自动化工程基础设施 · Local-First Personal OS / Agent Workflows / Open Research</sub>
 </p>
 
 <p align="center">
   <a href="https://github.com/lawyer112/personal-os-wiki">
-    <img alt="Featured project" src="https://img.shields.io/badge/Featured-Personal%20OS%20%2B%20Wiki-0369a1">
+    <img alt="Flagship: Personal OS + Wiki" src="https://img.shields.io/badge/Flagship-Personal%20OS%20%2B%20Wiki-0f766e?style=flat-square">
   </a>
-  <img alt="Focus" src="https://img.shields.io/badge/Focus-local--first%20AI-2ea44f">
-  <img alt="Builds" src="https://img.shields.io/badge/Builds-private%20AI%20systems-7c3aed">
-  <img alt="Contact" src="https://img.shields.io/badge/QQ-1908734030-f97316">
+  <a href="https://github.com/lawyer112/wechat-publisher-gateway-v2">
+    <img alt="WeChat Agent Gateway" src="https://img.shields.io/badge/Tool-WeChat%20Publisher%20Gateway-2563eb?style=flat-square">
+  </a>
+  <a href="https://www.youtube.com/@ZeroEntropyShow">
+    <img alt="YouTube Zero Entropy" src="https://img.shields.io/badge/YouTube-Zero%20Entropy-dc2626?style=flat-square&logo=youtube&logoColor=white">
+  </a>
+  <a href="./PROFILE.zh-CN.md">
+    <img alt="中文简介" src="https://img.shields.io/badge/文档-中文完整简介-111827?style=flat-square">
+  </a>
 </p>
 
-## About / 个人介绍
+---
 
-**English.** I build local-first AI systems for people and small teams who do not
-want AI to stay in a chat box. My work turns scattered notes, files, operations,
-model gateways, and agent output into a system with task state, evidence, review,
-and reusable project memory.
+### Core Architecture Philosophy
 
-**中文。** 我做本地优先的 AI 系统，服务于那些不想让 AI 只停留在聊天框里的人
-和小团队。我的工作是把碎片笔记、文件、业务流程、模型网关和 Agent 输出，
-变成有任务状态、有证据、有复核、有长期项目记忆的系统。
+Most AI tools optimize for **generating more text**. My focus is the missing engineering layer **after** generation — explicit task state, verifiable evidence, human/reviewer approval, and durable local memory written back for the next run:
 
 ```text
-messy input -> durable wiki -> executable tasks
-  -> agent work -> evidence -> review -> knowledge written back
+messy input ──▶ local Markdown wiki ──▶ explicit tasks
+                     ▲                        │
+                     │                        ▼
+           knowledge writeback ◀── review ◀── agent execution + evidence
 ```
 
-中文能力简介：[`PROFILE.zh-CN.md`](./PROFILE.zh-CN.md)
+---
 
-## What I Build
+### Featured Open-Source Projects
 
-- Personal OS: task state, project momentum, review loops, and decision records
-- Personal Wiki: Markdown knowledge bases, project memory, and knowledge graphs
-- Agent workflows: task claiming, evidence submission, reviewer handoff, context replay
-- Local AI stacks: private deployment, LAN services, and OpenAI-compatible gateways
-- Automation workbenches: content, research, operations, dashboards, and internal tools
-- GitHub launch packaging: README positioning, releases, demos, issues, and onboarding
+| Project | What It Solves | Stack | Status |
+| :--- | :--- | :--- | :--- |
+| [**personal-os-wiki**](https://github.com/lawyer112/personal-os-wiki) | **Local-first Personal OS + LLM Markdown Wiki** for AI agents: knowledge graph, task claiming, evidence submission, and reviewable execution loops. | TypeScript · Next.js · SQLite/Prisma · Docker | `v0.2.0` · Active (`v0.3.0` in progress) |
+| [**wechat-publisher-gateway-v2**](https://github.com/lawyer112/wechat-publisher-gateway-v2) | **WeChat Official Account publishing gateway** on WeChat CloudRun — zero AppSecret, token refresh, or IP-whitelist maintenance for AI agents & automation pipelines. | Python · Django · Docker · CloudRun | Active · Upgrading with MCP / Skill |
+| [**mbti-ai-open-study**](https://github.com/lawyer112/mbti-ai-open-study) | **12-language open interactive study** mapping how different personalities collaborate with and critique AI models ([Live Site](https://lawyer112.github.io/mbti-ai-open-study/)). | HTML · JS · GitHub Pages | Live |
 
-## Featured Project
+---
 
-### [Personal OS + Personal Wiki](https://github.com/lawyer112/personal-os-wiki)
+### Engineering Focus
 
-An open-source local-first Personal OS plus Markdown Wiki for AI agents.
+- **Local-First Agent Systems** — Task claiming protocols, audit trails, context replay, and human-in-the-loop review gates without locking private knowledge in third-party clouds.
+- **Knowledge Graphs & LLM Wikis** — Turning scattered notes, transcripts, and research papers into structured Markdown memory that agents can reliably query and update.
+- **Creator & Media Automation Pipelines** — Automated visual podcast rendering, word-level subtitle/Foley synchronization, publishing gateways, and code-first publishing toolchains.
+- **AI Evaluation & Open Research** — Multi-model adversarial benchmarks, cognitive science & AI philosophy essays, and reproducible evaluation harnesses.
 
-It is not another notes app. It is the missing execution layer after collection:
-what should happen next, who or which agent owns it, what evidence proves it moved,
-and what gets written back into long-term knowledge.
+---
 
-- Agent-ready task protocol: claim work, submit evidence, request review
-- Local-first data path with Docker demo and versioned release packages
-- Personal Wiki for durable notes, project records, and knowledge graph links
-- Latest public release: [v0.1.1](https://github.com/lawyer112/personal-os-wiki/releases/tag/v0.1.1)
+### Research & Media
 
-## Custom Work
+- **Zero Entropy (English Deep-Dive Visual Podcast)**: [youtube.com/@ZeroEntropyShow](https://www.youtube.com/@ZeroEntropyShow)
+- **零熵 (中文深度知识频道)**: [youtube.com/@lingshang0](https://www.youtube.com/@lingshang0)
+- **中文详细介绍与合作边界**: [`PROFILE.zh-CN.md`](./PROFILE.zh-CN.md)
 
-I can help turn a vague AI idea into a working private system:
-
-- personal or team knowledge base systems
-- AI agent task workbenches
-- local model gateway integration
-- internal admin systems and dashboards
-- content, research, writing, and media automation tools
-- public repo packaging and launch-readiness cleanup
-
-## Contact
-
-- QQ: 1908734030
-
-## Direction
-
-The long-term direction is a practical Personal OS: one place where human intent,
-project memory, agent work, and reviewable outcomes stay connected.
-
-If a project needs privacy, local control, and real execution state, that is the
-kind of system I am interested in building.
+> Interested in collaborating on local-first AI systems, agent protocols, or open-source tooling? Start a thread in [personal-os-wiki Discussions](https://github.com/lawyer112/personal-os-wiki/discussions) or open an Issue on any repository.
