@@ -2,14 +2,17 @@
 
 <p align="center">
   <strong>Building the execution layer where AI stops chatting and starts closing loops.</strong><br/>
-  <sub>构建本地优先的 AI 系统、可复核 Agent 工作台与自动化工程基础设施 · Local-First Personal OS / Agent Workflows / Open Research</sub>
+  <sub>Founder @ <a href="https://github.com/XinYao-Labs">XinYao Labs</a> · Local-First Personal OS / Reviewable Agent Workflows / Open Research</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/lawyer112/personal-os-wiki">
+  <a href="https://github.com/XinYao-Labs">
+    <img alt="Organization: XinYao Labs" src="https://img.shields.io/badge/Org-XinYao%20Labs-b45309?style=flat-square">
+  </a>
+  <a href="https://github.com/XinYao-Labs/personal-os-wiki">
     <img alt="Flagship: Personal OS + Wiki" src="https://img.shields.io/badge/Flagship-Personal%20OS%20%2B%20Wiki-0f766e?style=flat-square">
   </a>
-  <a href="https://github.com/lawyer112/wechat-publisher-gateway-v2">
+  <a href="https://github.com/XinYao-Labs/wechat-publisher-gateway-v2">
     <img alt="WeChat Agent Gateway" src="https://img.shields.io/badge/Tool-WeChat%20Publisher%20Gateway-2563eb?style=flat-square">
   </a>
   <a href="https://www.youtube.com/@ZeroEntropyShow">
@@ -35,13 +38,13 @@ messy input ──▶ local Markdown wiki ──▶ explicit tasks
 
 ---
 
-### Featured Open-Source Projects
+### Flagship Open-Source Projects (at [XinYao-Labs](https://github.com/XinYao-Labs))
 
 | Project | What It Solves | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| [**personal-os-wiki**](https://github.com/lawyer112/personal-os-wiki) | **Local-first Personal OS + LLM Markdown Wiki** for AI agents: knowledge graph, task claiming, evidence submission, and reviewable execution loops. | TypeScript · Next.js · SQLite/Prisma · Docker | `v0.2.0` · Active (`v0.3.0` in progress) |
-| [**wechat-publisher-gateway-v2**](https://github.com/lawyer112/wechat-publisher-gateway-v2) | **WeChat Official Account publishing gateway** on WeChat CloudRun — zero AppSecret, token refresh, or IP-whitelist maintenance for AI agents & automation pipelines. | Python · Django · Docker · CloudRun | Active · Upgrading with MCP / Skill |
-| [**mbti-ai-open-study**](https://github.com/lawyer112/mbti-ai-open-study) | **12-language open interactive study** mapping how different personalities collaborate with and critique AI models ([Live Site](https://lawyer112.github.io/mbti-ai-open-study/)). | HTML · JS · GitHub Pages | Live |
+| [**personal-os-wiki**](https://github.com/XinYao-Labs/personal-os-wiki) | **Local-first Personal OS + LLM Markdown Wiki** for AI agents: knowledge graph, task claiming, evidence submission, and reviewable execution loops. | TypeScript · Next.js · SQLite/Prisma · Docker | `v0.2.0` · Active (`v0.3.0` in progress) |
+| [**wechat-publisher-gateway-v2**](https://github.com/XinYao-Labs/wechat-publisher-gateway-v2) | **WeChat Official Account publishing gateway** on WeChat CloudRun — zero AppSecret, token refresh, or IP-whitelist maintenance for AI agents & automation pipelines. | Python · Django · Docker · CloudRun | Active · Upgrading with MCP / Skill |
+| [**mbti-ai-open-study**](https://github.com/XinYao-Labs/mbti-ai-open-study) | **12-language open interactive study** mapping how different personalities collaborate with and critique AI models. | HTML · JS · GitHub Pages | Live |
 
 ---
 
@@ -56,8 +59,9 @@ messy input ──▶ local Markdown wiki ──▶ explicit tasks
 
 ### Research & Media
 
+- **Open-Source Lab**: [github.com/XinYao-Labs](https://github.com/XinYao-Labs)
 - **Zero Entropy (English Deep-Dive Visual Podcast)**: [youtube.com/@ZeroEntropyShow](https://www.youtube.com/@ZeroEntropyShow)
 - **零熵 (中文深度知识频道)**: [youtube.com/@lingshang0](https://www.youtube.com/@lingshang0)
 - **中文详细介绍与合作边界**: [`PROFILE.zh-CN.md`](./PROFILE.zh-CN.md)
 
-> Interested in collaborating on local-first AI systems, agent protocols, or open-source tooling? Start a thread in [personal-os-wiki Discussions](https://github.com/lawyer112/personal-os-wiki/discussions) or open an Issue on any repository.
+> Interested in collaborating on local-first AI systems, agent protocols, or open-source tooling? Start a thread in [personal-os-wiki Discussions](https://github.com/XinYao-Labs/personal-os-wiki/discussions) or open an Issue on any repository.

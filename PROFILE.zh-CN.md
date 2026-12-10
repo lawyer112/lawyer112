@@ -1,7 +1,7 @@
 # lawyer112 中文简介
 
 > **让 AI 停止空聊，开始闭环交付。**  
-> 专注本地优先（Local-First）AI 系统、可复核 Agent 任务协议、私有知识图谱与创作者自动化工程基础设施。
+> [**XinYao Labs**](https://github.com/XinYao-Labs) 发起人 · 专注本地优先（Local-First）AI 系统、可复核 Agent 任务协议、私有知识图谱与创作者自动化工程基础设施。
 
 ---
 
@@ -23,13 +23,13 @@
 
 ---
 
-## 代表开源项目
+## 代表开源项目（主阵地：[XinYao-Labs](https://github.com/XinYao-Labs)）
 
 | 项目 | 核心定位 | 技术栈 |
 | :--- | :--- | :--- |
-| [**personal-os-wiki**](https://github.com/lawyer112/personal-os-wiki) | 面向 AI Agent 的本地优先 Personal OS + Markdown 知识库，内置知识图谱、任务认领与证据复核闭环 | TypeScript · Next.js · Docker |
-| [**wechat-publisher-gateway-v2**](https://github.com/lawyer112/wechat-publisher-gateway-v2) | 基于微信云托管的微信公众号发布网关，免维护 AppSecret / access_token / IP 白名单，专为 AI Agent 自动化打造 | Python · Django · CloudRun |
-| [**mbti-ai-open-study**](https://github.com/lawyer112/mbti-ai-open-study) | 12 语言 MBTI × AI 协作习惯开放调研与交互站点（[在线访问](https://lawyer112.github.io/mbti-ai-open-study/)） | HTML · GitHub Pages |
+| [**personal-os-wiki**](https://github.com/XinYao-Labs/personal-os-wiki) | 面向 AI Agent 的本地优先 Personal OS + Markdown 知识库，内置知识图谱、任务认领与证据复核闭环 | TypeScript · Next.js · Docker |
+| [**wechat-publisher-gateway-v2**](https://github.com/XinYao-Labs/wechat-publisher-gateway-v2) | 基于微信云托管的微信公众号发布网关，免维护 AppSecret / access_token / IP 白名单，专为 AI Agent 自动化打造 | Python · Django · CloudRun |
+| [**mbti-ai-open-study**](https://github.com/XinYao-Labs/mbti-ai-open-study) | 12 语言 MBTI × AI 协作习惯开放调研与交互站点 | HTML · GitHub Pages |
 
 ---
 
@@ -44,7 +44,7 @@
 
 ## 交流与定制合作
 
-欢迎在 [personal-os-wiki Discussions](https://github.com/lawyer112/personal-os-wiki/discussions) 发起技术讨论或提交 Issue。
+欢迎在 [personal-os-wiki Discussions](https://github.com/XinYao-Labs/personal-os-wiki/discussions) 发起技术讨论或提交 Issue。
 
 如需私有知识库、Agent 任务工作台、本地 AI 网关或自动化内容管线定制合作：
 - **QQ**：`1908734030`
